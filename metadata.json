@@ -1,0 +1,6 @@
+{
+  "name": "AutoCare Hub",
+  "description": "A comprehensive platform for car owners to find, review, and book appointments with certified mechanics and dealerships specialized in their vehicle models.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
